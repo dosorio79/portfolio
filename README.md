@@ -4,10 +4,10 @@ A modern, minimalist portfolio website built with Astro. This static site showca
 
 [![CI](https://github.com/dosorio79/portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/dosorio79/portfolio/actions/workflows/ci.yml)
 [![Pages](https://github.com/dosorio79/portfolio/actions/workflows/pages.yml/badge.svg)](https://github.com/dosorio79/portfolio/actions/workflows/pages.yml)
-[![Astro](https://img.shields.io/badge/Astro-6.0-BC52EE?logo=astro&logoColor=white)](https://astro.build)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.2-38B2AC?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
-[![Node.js](https://img.shields.io/badge/Node-22.12%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org)
+[![Astro](https://img.shields.io/badge/Astro-7.5-BC52EE?logo=astro&logoColor=white)](https://astro.build)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.3-38B2AC?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+[![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![Node.js](https://img.shields.io/badge/Node-22.24.0-339933?logo=node.js&logoColor=white)](https://nodejs.org)
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Deployed-222?logo=github&logoColor=white)](https://pages.github.com)
 [![MIT License](https://img.shields.io/badge/Code%20License-MIT-0b7?logo=opensourceinitiative&logoColor=white)](LICENSE)
 [![CC BY-NC-ND 4.0](https://img.shields.io/badge/Content%20License-CC%20BY--NC--ND%204.0-03c?logo=creativecommons&logoColor=white)](CONTENT_LICENSE.md)
@@ -48,7 +48,7 @@ A modern, minimalist portfolio website built with Astro. This static site showca
 
 All commands are run from the root of the project:
 
-This project targets Node.js `22.12.0` or newer.
+This project targets Node.js `22.24.0`, pinned in `.nvmrc`.
 
 If you use `nvm`, run `nvm use` before installing dependencies or running Astro commands.
 
